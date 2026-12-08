@@ -18,6 +18,13 @@ Người chuẩn bị thuyết trình xem [playbook experimental tiếng Việt]
 - [`results/five_experiments/`](results/five_experiments/): cấu hình, bảng CSV và hình của lần chạy notebook chế độ nhanh.
 - [`results/alpha_sensitivity/`](results/alpha_sensitivity/): cấu hình, báo cáo, bảng kết quả, hình và dấu vết mô phỏng alpha đã lưu.
 
+## HQL/Meta-HQL: replication và nghiên cứu bổ sung
+
+- [`replication/independent_author_convention/`](replication/independent_author_convention/README.md) có engine độc lập, oracle, lệnh chạy lại và chứng cứ lưu cho **102/102 trường hợp** của thí nghiệm online bổ trợ. Đây là đối chiếu đúng phạm vi gói bổ trợ, không phải tái lập toàn bài báo hay xác minh định lý. Tệp gốc và dữ liệu Rossmann phải được tải riêng từ nhà phát hành.
+- [`experiments/presentation_study/`](experiments/presentation_study/README.md) và [`results/presentation_study_confirmed_20261201/`](results/presentation_study_confirmed_20261201/README.md) ghi giao thức, mã và kết quả xác nhận cuối: 19 cấu hình × 100 seed (300–399), 1.900 lượt learner và 800 lượt benchmark. Đây là profile nghiên cứu sau replication, có chỉnh sửa được khai báo; không kế thừa bảo đảm lý thuyết của bài. Có 377 lượt dùng fallback sau khi arm cố định bị loại.
+- [`replication_audit/`](replication_audit/README.md) vẫn là công cụ audit notebook tác giả, riêng với engine độc lập ở trên. Notebook năm thí nghiệm quick đã có trong repo là minh họa, không phải CB sweep cỡ `10^5`.
+- Seoul, Mao, M5 và thí nghiệm §7 multiproduct backlogging chưa có mã/kết quả nguồn trong workspace được kiểm tra nên không được đưa vào lần cập nhật này. FQL/Mimic-QL hiện vẫn ở phạm vi teaching adaptation theo [`docs/mimic_teaching_scope.md`](docs/mimic_teaching_scope.md).
+
 ## Tiến độ đợt 3–5 trong cloud
 
 - **Đợt 3: đã đóng gói và kiểm tra phân tích kết quả lưu trữ.** ZIP nhúng trong

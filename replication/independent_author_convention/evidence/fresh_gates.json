@@ -1,0 +1,59 @@
+[
+  {
+    "dataset": "synthetic",
+    "advice": false,
+    "cost": 4210.700000000001,
+    "seconds": 13.093265802999667,
+    "matched": true,
+    "checked": {
+      "demand": true,
+      "source_demand": true,
+      "init": true,
+      "trace": true,
+      "events": true,
+      "scheduler_events": true,
+      "final": true
+    },
+    "update_events_compared": 2340,
+    "scheduler_events_compared": 54,
+    "days_compared": 5000
+  },
+  {
+    "dataset": "rossmann",
+    "advice": false,
+    "cost": 59801.0,
+    "seconds": 13.231480301999909,
+    "matched": true,
+    "checked": {
+      "demand": true,
+      "source_demand": true,
+      "init": true,
+      "trace": true,
+      "events": true,
+      "scheduler_events": true,
+      "final": true
+    },
+    "update_events_compared": 266,
+    "scheduler_events_compared": 28,
+    "days_compared": 938
+  },
+  {
+    "dataset": "rossmann",
+    "advice": true,
+    "cost": 56470.0,
+    "seconds": 12.143097569998645,
+    "matched": true,
+    "checked": {
+      "demand": true,
+      "source_demand": true,
+      "init": true,
+      "trace": true,
+      "events": true,
+      "scheduler_events": true,
+      "final": true
+    },
+    "update_events_compared": 266,
+    "scheduler_events_compared": 28,
+    "days_compared": 938
+  }
+]

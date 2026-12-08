@@ -1,0 +1,19 @@
+{
+  "completed": true,
+  "profile_runs": 1900,
+  "independent_seeds": 100,
+  "benchmark_evaluations": 800,
+  "all_physical_checks_passed": true,
+  "failed_runs": 0,
+  "fallback_runs": 377,
+  "fallback_days": 1823580,
+  "runtime_seconds": 219.59498772900042,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "frozen_protocol_sha256": "356faad06f618b8184bdc3be247f71f1ada2419dd7e92ba8a6b674f5626cb06e",
+  "table_hashes": {
+    "runs.csv": "6ad8c1bea203f6882b019fb9d154fcaafe085b60f1c1a3aac7e5c1d204641e61",
+    "benchmarks.csv": "7e318125dfa20723d39c421aef33cff1d8a7ee2aedb9c4791af3eb729b11ae46"
+  }
+}

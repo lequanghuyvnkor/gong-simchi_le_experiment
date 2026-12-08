@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "DP agrees with exhaustive decision tree for every small state",
+      "passed": true
+    },
+    {
+      "check": "Source demand identity, balanced cyclic means, and deterministic benchmark",
+      "passed": true
+    },
+    {
+      "check": "Learning interface rejects future/unobserved days",
+      "passed": true
+    },
+    {
+      "check": "meta_phase_replenish: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "meta_no_order: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "fixed_arm_0: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "fixed_arm_1: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "fixed_arm_2: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "fixed_arm_3: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "fixed_arm_4: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "declared_1: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "declared_4: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "declared_6: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "declared_10: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a0_h1: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a0_h5: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a0.5_h1: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a0.5_h5: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a1_h1: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "cyclic_a1_h5: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "confidence_0.5: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "confidence_2: physical feasibility and exact full-demand/sales-only/fast state parity",
+      "passed": true
+    },
+    {
+      "check": "Changing future demand leaves preceding decisions unchanged",
+      "passed": true
+    },
+    {
+      "check": "Single-copy decisions preserve inherited updates before the terminal intervention",
+      "passed": true
+    },
+    {
+      "check": "H=1 stops at T and cannot count empty episodes as new learning",
+      "passed": true
+    },
+    {
+      "check": "Hidden lost demand cannot change Meta arm statistics, Q/V, candidate sets or decisions",
+      "passed": true
+    }
+  ],
+  "seconds": 9.469719209999312
+}

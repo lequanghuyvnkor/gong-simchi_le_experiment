@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "profile_runs": 1900,
+  "independent_seeds": 100,
+  "benchmark_evaluations": 800,
+  "archived_paths_replayed": 2700,
+  "path_manifest_sha256": "9885dcf0f49280773c64ed67b345778e6ec712277fb2d7c44b1fedd9c234e00d",
+  "checks": {
+    "identical_seed_scope": true,
+    "same_real_day_budget": true,
+    "physical_decision_replay": true,
+    "independent_cost_replay": true,
+    "all_failures_retained": true,
+    "primary_family_size": 8
+  },
+  "fallback_runs": 377,
+  "terminal_completion_runs": 0
+}
