@@ -1,0 +1,67 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+START cell 0: # Gong & Simchi-Levi: 5 thực nghiệm cho bài trình bày 45 phút  Notebook tự 
+START cell 1: from dataclasses import dataclass, asdict from functools import lru_cache f
+Fontconfig error: No writable cache directories
+DONE cell 1
+Fontconfig error: No writable cache directories
+
+Output: /workspace/gong-simchi_le_experiment/results/five_experiments_report_20261209
+
+START cell 2: ## 1. Môi trường, benchmark và cách đo  Nhu cầu nguyên có ba điểm hỗ trợ tạ
+START cell 3: @dataclass(frozen=True) class DemandModel:     amplitude: float = BASE_AMPL
+DONE cell 3
+START cell 4: ## 2. Learner dùng phản hồi một phía  Mỗi bản sao dùng một episode H bước t
+START cell 5: class ShiftedHQL:     """Finite-grid practical variant. observe_episode get
+DONE cell 5
+START cell 6: ## 3. Kiểm tra tính đúng trước khi chạy thí nghiệm  Kiểm tra cân bằng tồn k
+START cell 7: from itertools import product  def verify_core():     m = DemandModel(1., .
+DONE cell 7
+PASS: one/two-period DP, theta limit, CVaR atoms, pseudo-cost identity, fixed means, MC oracle.
+
+START cell 8: ## TN1. Chu kỳ và tốc độ học (8–17 phút)  Quét a=0,.5,1, giữ v cố định. Dùn
+START cell 9: AMPLITUDES = [0., .5, 1.] panels = {a: run_online_panel(a, BASE_VOL, PENALT
+DONE cell 9
+Online panel a=0, v=0.35, p=4 complete
+
+Online panel a=0.5, v=0.35, p=4 complete
+
+Online panel a=1, v=0.35, p=4 complete
+
+START cell 10: **Khi thuyết trình:** phân biệt khoảng cách do không xét pha và khoảng cách
+START cell 11: ## TN2. Cơ chế nội bộ và chuyển giao tồn kho (17–23 phút)  Dùng seed đầu ti
+START cell 12: trace = BASE_PANEL['traces'][0] log2 = pd.DataFrame(trace) log2.insert(0, '
+DONE cell 12
+START cell 13: ### Giải thích kết quả: tỉa hành động, loại arm và hai loại chờ  Ở mỗi pha,
+START cell 14: ## TN3. Biến động và đuôi chi phí (23–29 phút)  Hai phép đo có chủ đích khá
+START cell 15: VOLS, PENALTIES = [.1, .35, .65], [2., 4.] vol_rows, tail_rows, tail_sample
+DONE cell 15
+Online panel a=1, v=0.1, p=2 complete
+
+Online panel a=1, v=0.35, p=2 complete
+
+Online panel a=1, v=0.65, p=2 complete
+
+Online panel a=1, v=0.1, p=4 complete
+
+Online panel a=1, v=0.65, p=4 complete
+
+START cell 16: ### Giải thích kết quả: biến động, critical ratio và khoảng cách learner–or
+START cell 17: ## TN4. Mục tiêu nhạy cảm rủi ro (29–34 phút)  Giải DP biết phân phối cho \
+START cell 18: RISK_MODEL = DemandModel(1., .65, HOLDING, PENALTY) THETAS = [0., .005, .01
+DONE cell 18
+Monte Carlo entropic estimates can be noisy in the tail; exact DP objective is the reference.
+
+START cell 19: **Diễn giải kết quả:** mục tiêu entropic với \(\theta>0\) là \[ J_\theta(C)
+START cell 20: ## TN5. Chi phí vốn và giá trị chờ (34–40 phút)  Giá vốn đơn vị cₚ=1000, r 
+START cell 21: CAPITAL_PRICE, DELTA_YEAR = 1000., 1 / 365 RATES, FIXED_COSTS = [0., .1, .2
+DONE cell 21
+Cost comparisons across rates include changed prices; also read physical inventory and order frequency.
+
+START cell 22: ### Giải thích kết quả: chi phí vốn, lưới tồn và giá trị chờ  Notebook quy 
+START cell 23: ## Tổng hợp để thuyết trình và kiểm tra sau chạy  Những kết luận dưới đây đ
+START cell 24: def final_checks():     for panel in panels.values():         for d, tr in 
+DONE cell 24
+PASS: physical feasibility, censoring, no disposal, DP risk optimality and capital zero limit.
+
+START cell 25: ## Tài liệu và giới hạn sử dụng kết quả  1. Gong & Simchi-Levi, *Bandits at
+REPORT COMPLETE /workspace/gong-simchi_le_experiment/results/five_experiments_report_20261209

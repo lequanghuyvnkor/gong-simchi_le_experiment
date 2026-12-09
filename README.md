@@ -16,6 +16,7 @@ Người chuẩn bị thuyết trình xem [playbook experimental tiếng Việt]
 - [`experiments/alpha_sensitivity/run_alpha_demo.py`](experiments/alpha_sensitivity/run_alpha_demo.py): so sánh năm công thức alpha trên năm kịch bản nhu cầu.
 - [`replication_audit/`](replication_audit/README.md): công cụ chạy kiểm tra chỉ đọc trên gói bổ sung chính thức, kèm checksum và kết quả kiểm tra đã lưu.
 - [`results/five_experiments/`](results/five_experiments/): cấu hình, bảng CSV và hình của lần chạy notebook chế độ nhanh.
+- [`results/five_experiments_report_20261209/`](results/five_experiments_report_20261209/README.md): kết quả report mode TN1–TN5 đã chạy và kiểm chứng ngày 09/12/2026: **30 trajectories × 1.600 cycles × 20.000 evaluation paths**, gồm notebook đã chạy, 10 hình PNG/SVG, 13 bảng CSV và báo cáo HTML.
 - [`results/alpha_sensitivity/`](results/alpha_sensitivity/): cấu hình, báo cáo, bảng kết quả, hình và dấu vết mô phỏng alpha đã lưu.
 
 ## HQL/Meta-HQL: replication và nghiên cứu bổ sung
